@@ -1,0 +1,99 @@
+const { log } = require('console')
+const os = require('os')
+const path = require('path')
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+const math = require('./math')
+//Instead of calling math module every time we can use destructuring
+// const {add, subtract, multiply, divide} = require('./math')
+
+//================= Basis of Node JS ===================
+
+// 1) Node runs on V8 engine
+// 2) Node JS runs on a server - not in a browser (backend not frontend)
+// 3) Node JS uses CommonJS module system instead of ES6 modules
+// 4) Node JS is single threaded and asynchronous in nature
+// 6) Missing some JS API's like FETCH, DOM etc.
+
+
+
+// console.log(os.platform())
+// console.log(os.version())
+// console.log(os.type())
+// console.log(os.homedir())
+
+console.log(__dirname)
+//__dirname shows the current folder path where the file is located
+console.log(__filename) 
+
+
+console.log(path.basename(__filename))
+console.log("basename name using path module:", )
+console.log(path.dirname(__filename))
+console.log("dirname using path module:", )
+// console.log(path.extname(__filename))
+// console.log("extname using path module:", )
+// console.log(path.parse(__filename)) 
+// console.log("parse using path module:", )
+
+
+
+
+//================= Modules in Node JS ===================
+//How to call Module in Node JS
+console.log("Addition:", math.add(5,3))
+console.log("Subtraction:", math.subtract(5,3))
+console.log("Multiplication:", math.multiply(5,3))
+console.log("Division:", math.divide(5,3))
